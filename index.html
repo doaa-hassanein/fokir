@@ -1,522 +1,383 @@
-<html>
-
+<!DOCTYPE html>
+<html lang="en">
 <head>
-    <title>Fokir</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
-        integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
-        crossorigin="anonymous" referrerpolicy="no-referrer" />
-
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/v4-font-face.min.css"
-        integrity="sha512-vU8GapgME7Cc/sHTwbn2Q1eMBgE/ZBU8JL/oRo+Cw/frBXtmeekNEYbNe2gezj/cPaSdkTdERyimVSb+2F6f0A=="
-        crossorigin="anonymous" referrerpolicy="no-referrer" />
-        
-    <link rel="stylesheet" href="./all.min.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Fokir | Modern Creative Portfolio</title>
+    <!-- Font Awesome 6 (free) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Google Fonts: Modern typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Main CSS file (separate) -->
     <link rel="stylesheet" href="./css/style.css">
 </head>
-
 <body>
-    <div class="sec1">
-        <div class="overlay">
 
+    <!-- ========== HERO SECTION ========== -->
+    <div class="sec1" id="home">
+        <div class="overlay">
             <div class="container">
                 <div class="left">
-                    <h2> Fokir </h2>
+                    <h2>Fokir</h2>
                 </div>
-
                 <div class="right">
                     <ul>
-                        <li class="listitem">
-                            <span class="home">
-                                <a href="#" style="color: #ff305b;"> Home </a>
-                            </span>
-                        </li>
-                        <li class="listitem">
-                            <a href="#sec2"> About </a>
-                        </li>
-                        <li class="listitem">
-                            <a href="#sec3"> Services </a>
-                        </li>
-                        <li class="listitem">
-                            <a href="#sec4"> Portfolio </a>
-                        </li>
-                        <li class="listitem">
-                            <a href="#sec5"> Testimonial </a>
-                        </li>
-                        <li class="listitem">
-                            <a href="#sec6"> Blog </a>
-                        </li>
-                        <li class="listitem">
-                            <a href="#sec7"> Contact </a>
-                        </li>
-                        <div class="clr"></div>
+                        <li class="listitem"><a href="#home" style="color: #ff305b;">Home</a></li>
+                        <li class="listitem"><a href="#about">About</a></li>
+                        <li class="listitem"><a href="#services">Services</a></li>
+                        <li class="listitem"><a href="#portfolio">Portfolio</a></li>
+                        <li class="listitem"><a href="#testimonial">Testimonial</a></li>
+                        <li class="listitem"><a href="#blog">Blog</a></li>
+                        <li class="listitem"><a href="#contact">Contact</a></li>
                     </ul>
                 </div>
                 <div class="clr"></div>
             </div>
-            <!-- div2 content -->
-            <div class="content ">
 
-                <p class="text1"> Hello i'm </p>
-                <h1 class="text"> ALEX SMITH </h1>
-               <div class="typewriter">
-   professional Web <span id="word"></span><span class="cursor"></span>
-</div>
+            <div class="content">
+                <p class="text1">Hello I'm</p>
+                <h1 class="text">ALEX SMITH</h1>
+                <div class="typewriter">
+                    Professional Web <span id="word"></span><span class="cursor"></span>
+                </div>
             </div>
         </div>
-
-
     </div>
 
-    <div class="sec2" id="sec2">
-
-        <div class=" item2 sec2-img">
-            <div class="img-overlay">
-            <img class="porfile-photo" style="border-radius: 5px;" src="./images/about.jpg" alt="about">
+   <!-- ========== SECTION 2: ABOUT ========== -->
+<div class="sec2" id="about">
+    <div class="item2 sec2-img">
+        <div class="img-overlay">
+            <img class="profile-photo" src="./images/about.jpg" alt="about">
             <div class="hover-layer">
-                 <ul>
-                <li>
-                    <a href="#">
-
-                        <i class="fa fa-facebook"></i>
-                    </a>
-                </li>
-                <li>
-                    <a href="#">
-
-                        <i class="fa fa-twitter"></i>
-                    </a>
-                </li>
-                <li>
-
-                    <a href="#">
-
-                        <i class="fa fa-google"></i>
-                    </a>
-                </li>
-                <li>
-                    <a href="#">
-
-                        <i class="fa fa-github"></i>
-                    </a>
-                </li>
-            </ul>
-            </div>
-</div>
-            <div class="border">
+                <ul>
+                    <li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
+                    <li><a href="#"><i class="fab fa-twitter"></i></a></li>
+                    <li><a href="#"><i class="fab fa-google"></i></a></li>
+                    <li><a href="#"><i class="fab fa-github"></i></a></li>
+                </ul>
             </div>
         </div>
+        <div class="border"></div>
+    </div>
 
-        <div class=" item2 sec-text">
-            <h1>
-                <span style="color: #ff305b;">
-                    I
-                </span>
-                HELLO,
-            </h1>
-            <p>
-                Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et
-                dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip
-                ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu
-                fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia
-                deserunt mollit anim id est laborum.
-            </p>
+    <div class="item2 sec-text">
+        <h1><span>I</span> HELLO,</h1>
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
 
-            <div class="data">
+        <div class="about-info-grid">
+            <div class="info-col">
                 <ul>
-                    <li>
-                        <span> Name: </span>
-                        " Rdam smith"
-                    </li>
-                    <li>
-                        <span> Age: </span>
-                        " 26 Year "
-                    </li>
-                    <li>
-                        <span> Freelance: </span>
-                        " Available "
-                    </li>
+                    <li><span>Name:</span> Rdam smith</li>
+                    <li><span>Job Title:</span> UI/UX Designer</li>
+                    <li><span>Age:</span> 26 Year</li>
                 </ul>
             </div>
-
-
-            <div class="data">
+            <div class="info-col">
                 <ul>
-                    <li>
-                        <span> Job Title: </span>
-                        " UI/UX Designer "
-                    </li>
-                    <li>
-                        <span> Location: </span>
-                        " RUnited States, US "
-                    </li>
-                    <li>
-                        <span> E-mail: </span>
-                        " example@gmail.com "
-                    </li>
+                    <li><span>Location:</span> United States, US</li>
+                    <li><span>Freelance:</span> Available</li>
+                    <li><span>E-mail:</span> example@gmail.com</li>
                 </ul>
-            </div>
-            <div class="clr"></div>
-
-            <div class="btns">
-                <a href="#" class="btn1"> Download CV
-                    <i class="fa fa-download"></i>
-                </a href="#">
-                <a href="#" class="btn1"> Hire Me
-                    <i class="fa fa-paper-plane">
-
-                    </i> </a href="#">
             </div>
         </div>
         <div class="clr"></div>
-    </div>
 
-    <div class="sec3" id="sec3">
-        <div class="sec3-text">
-            <h1> Our Services </h1>
+        <div class="btns">
+            <a href="#" class="btn1">Download CV <i class="fas fa-download"></i></a>
+            <a href="#" class="btn1">Hire Me <i class="fas fa-paper-plane"></i></a>
         </div>
+    </div>
+    <div class="clr"></div>
+</div>
 
+    <!-- ========== SERVICES SECTION ========== -->
+    <div class="sec3" id="services">
+        <div class="sec3-text">
+            <h1>Our Services</h1>
+        </div>
         <div class="item3">
-
             <div class="text3">
                 <i class="fa-solid fa-pen-ruler"></i>
                 <h3>UI/UX DESIGN</h3>
-                <p>Lorem ipsum dolor sit amet,<br /> consectetur adipisicing elit. Ratione <br />adipisci mollitia quis
-                    necstatibus.</p>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ratione adipisci mollitia quis necstatibus.</p>
             </div>
             <div class="text3">
                 <i class="fa-solid fa-code"></i>
-
                 <h3>APP DEVELOPMENT</h3>
-                <p>Lorem ipsum dolor sit amet,<br /> consectetur adipisicing elit. Ratione <br />adipisci mollitia quis
-                    necstatibus.</p>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ratione adipisci mollitia quis necstatibus.</p>
             </div>
             <div class="text3">
-                <i class="fa-sharp fa-solid fa-table-columns"></i>
+                <i class="fa-solid fa-table-columns"></i>
                 <h3>PRODUCT DESIGN</h3>
-                <p>Lorem ipsum dolor sit amet,<br /> consectetur adipisicing elit. Ratione <br />adipisci mollitia quis
-                    necstatibus.</p>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ratione adipisci mollitia quis necstatibus.</p>
             </div>
             <div class="text3">
-
-                <i class="fa-sharp fa-solid fa-gears"></i>
+                <i class="fa-solid fa-gears"></i>
                 <h3>UI/UX DESIGN</h3>
-                <p>Lorem ipsum dolor sit amet,<br /> consectetur adipisicing elit. Ratione <br />adipisci mollitia quis
-                    necstatibus.</p>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ratione adipisci mollitia quis necstatibus.</p>
             </div>
             <div class="clr"></div>
         </div>
-
-
     </div>
 
-
-    <!-- section 3 end -->
-
-    <!-- section 4 start -->
-    <div class="sec4" id="sec4">
-        <div class="sec4-text">
-            <h1 style="text-align: center;">Our Portfolio</h1>
-        </div>
-        <div class="sec4-btn">
-            <button style="color: #ff305b;" class="buttons">ALL</button>
-            <button class="buttons">GRAPHIC</button>
-            <button class="buttons">WEB DESIGN</button>
-            <button class="buttons">BRANDING</button>
-        </div>
-
-        <table>
-            <tr>
-                <td>
-                    <img style="width: 400px;" src="./images/portfolio/1.jpg" alt="1">
-                </td>
-                <td>
-                    <img style="width: 400px;" src="./images/portfolio/2.jpg" alt="2">
-                </td>
-                <td>
-                    <img style="width: 400px;" src="./images/portfolio/3.jpg" alt="3">
-                </td>
-            </tr>
-            <tr>
-                <td>
-                    <img style="width: 400px;" src="./images/portfolio/4.jpg" alt="4">
-                </td>
-                <td>
-                    <img style="width:400px;" src="./images/portfolio/5.jpg" alt="5">
-                </td>
-                <td>
-                    <img style="width: 400px;" src="./images/portfolio/6.jpg" alt="6">
-                </td>
-            </tr>
-        </table>
-
+    <!-- ========== PORTFOLIO SECTION ========== -->
+   
+<div class="sec4" id="portfolio">
+    <div class="sec4-text">
+        <h1>Our Portfolio</h1>
+    </div>
+    <div class="sec4-btn">
+        <button class="buttons" style="color: #ff305b;">ALL</button>
+        <button class="buttons">GRAPHIC</button>
+        <button class="buttons">WEB DESIGN</button>
+        <button class="buttons">BRANDING</button>
     </div>
 
-    <!-- end section 4 -->
+    <table>
+        <tr>
+            <td>
+                <div class="portfolio-item">
+                    <img src="./images/portfolio/1.jpg" alt="portfolio1">
+                    <div class="portfolio-overlay">
+                        
+                    </div>
+                </div>
+            </td>
+            <td>
+                <div class="portfolio-item">
+                    <img src="./images/portfolio/2.jpg" alt="portfolio2">
+                    <div class="portfolio-overlay">
+                       
+                    </div>
+                </div>
+            </td>
+            <td>
+                <div class="portfolio-item">
+                    <img src="./images/portfolio/3.jpg" alt="portfolio3">
+                    <div class="portfolio-overlay">
+                        
+                    </div>
+                </div>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <div class="portfolio-item">
+                    <img src="./images/portfolio/4.jpg" alt="portfolio4">
+                    <div class="portfolio-overlay">
+                        
+                    </div>
+                </div>
+            </td>
+            <td>
+                <div class="portfolio-item">
+                    <img src="./images/portfolio/5.jpg" alt="portfolio5">
+                    <div class="portfolio-overlay">
+                        
+                    </div>
+                </div>
+            </td>
+            <td>
+                <div class="portfolio-item">
+                    <img src="./images/portfolio/6.jpg" alt="portfolio6">
+                    <div class="portfolio-overlay">
+                        
+                    </div>
+                </div>
+            </td>
+        </tr>
+    </table>
+</div>
 
-    <!-- start section 5 -->
-
-    <div class="sec5" id="sec5">
-       
+    <!-- ========== COUNTERS SECTION ========== -->
+    <div class="sec5">
         <div class="item5">
-
-            <div class="icons">
-                <i class="fa fa-users">
-
-                </i>
-            </div>
-            <h2>200</h2>
+            <div class="icons"><i class="fas fa-users"></i></div>
+             <h2><span class="counter-number" data-target="200" data-animated="false">0</span></h2>
             <h3>Team members</h3>
         </div>
         <div class="item5">
-
-
-
-            <div class="icons">
-                <i class="fa fa-cloud-download">
-
-                </i>
-            </div>
-            <h2>345</h2>
+            <div class="icons"><i class="fas fa-cloud-download"></i></div>
+            <h2><span class="counter-number" data-target="345" data-animated="false">0</span></h2>
             <h3>Complete Projects</h3>
         </div>
         <div class="item5">
-
-            <div class="icons">
-                <i class="fa fa-file">
-
-                </i>
-            </div>
-            <h2>1800</h2>
+            <div class="icons"><i class="fas fa-file"></i></div>
+            <h2><span class="counter-number" data-target="1800" data-animated="false">0</span></h2>
             <h3>Files Downloaded</h3>
         </div>
         <div class="item5">
-
-            <div class="icons">
-                <i class="fa fa-coffee">
-
-                </i>
-            </div>
-
-            <h2>1200</h2>
+            <div class="icons"><i class="fas fa-coffee"></i></div>
+              <h2><span class="counter-number" data-target="1200" data-animated="false">0</span></h2>
             <h3>Lines Of Code</h3>
         </div>
         <div class="clr"></div>
-
     </div>
 
-    <div class="sec6" id="sec6">
-
+    <!-- ========== TESTIMONIAL SECTION ========== -->
+    <div class="sec6" id="testimonial">
         <div class="sec6-text">
             <h1>Client's Feedback</h1>
-
         </div>
-
-        <!-- <div class="color">
-
-        </div> -->
-
         <div class="sec6-content">
             <div class="sec6-img">
                 <img src="./images/feedback.jpg" alt="feedback">
             </div>
-
             <div class="sec6-content2">
                 <h2>Alex ander</h2>
-                <h3>
-                    <a href="#">
-                        <i class="fas fa-map-marker-alt"></i>
-                        united</a>
-                </h3>
-                <p>
-                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Architecto ,<br /> dolor provident in
-                    iusto, expedita ducimus ut temporibus voluptatibus <br /> ipsum beatae. Reprehenderit, impedit
-                    expedita
-                    praesentium ab voluptates libero! <br />Ab, illum dolorem!
-                </p>
+                <h3><a href="#"><i class="fas fa-map-marker-alt"></i> united</a></h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Architecto, dolor provident in iusto, expedita ducimus ut temporibus voluptatibus ipsum beatae. Reprehenderit, impedit expedita praesentium ab voluptates libero! Ab, illum dolorem!</p>
                 <div class="sec6-rate">
-                    <i class="fa fa-star "></i>
-                    <i class="fa fa-star "></i>
-                    <i class="fa fa-star "></i>
-                    <i class="fa fa-star"></i>
-                    <i class="fa fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
                 </div>
-
             </div>
         </div>
-
     </div>
 
-
-    <div class="sec7" id="sec7">
+    <!-- ========== BLOG SECTION ========== -->
+    <div class="sec7" id="blog">
         <div class="sec7-top">
             <h1>Our Blog</h1>
         </div>
-
-
         <div class="sec7-content">
             <div class="item7">
-                <img style="height: 211px;" src="./images/blog/12.jpg" alt="blog">
+                <img src="./images/blog/12.jpg" alt="blog">
                 <div class="sec7-text">
                     <p>23 November, 2015</p>
-                    <h2>
-                        <a href="https://routeegy.github.io/Fokir/blog-details.html">Web Design Blog Post</a>
-                    </h2>
-                    <p>Lorem ipsum dolor sit amet, consectetur <br />adipisicing elit. Consequuntur ea, quis<br />
-                        magnam deserunt eius incidunt repellat<br /> molestiae.</p>
+                    <h2><a href="#">Web Design Blog Post</a></h2>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Consequuntur ea, quis magnam deserunt eius incidunt repellat molestiae.</p>
                 </div>
-
-                
-                <a href="#" style="padding-left: 15px; font-size: 14px;" class="link">READ MORE <i class="fa-solid fa-arrow-right"></i></a>
+                <a href="#" class="link">READ MORE <i class="fas fa-arrow-right"></i></a>
             </div>
             <div class="item7">
-                <!-- <video controls style="height: 211px; width: 375;">
-                    <source src="https://www.youtube.com/watch?v=uVju5--RqtY" type="video/mp4">
-                    error
-                </video> -->
-                <a class="video" href="#">
-                    <iframe width="375px" height="211px" src="https://www.youtube.com/embed/uVju5--RqtY"
-                        title="Envato - Bringing Ideas to Life" frameborder="0"
-                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
-
-                    </iframe>
-                </a>
-
+                <iframe width="100%" height="211" src="https://www.youtube.com/embed/uVju5--RqtY" title="YouTube video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                 <div class="sec7-text">
                     <p>20 April, 2018</p>
-                    <h2>
-                        <a href="https://routeegy.github.io/Fokir/blog-details.html">Development Blog Post</a>
-                    </h2>
-                    <p>Lorem ipsum dolor sit amet, consectetur <br />adipisicing elit. Consequuntur ea, quis<br />
-                        magnam deserunt eius incidunt repellat<br /> molestiae.</p>
+                    <h2><a href="#">Development Blog Post</a></h2>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Consequuntur ea, quis magnam deserunt eius incidunt repellat molestiae.</p>
                 </div>
-
-                <a href="#" style="padding-left: 15px ; font-size: 14px;" class="link">READ MORE <i class="fa-solid fa-arrow-right"></i></a>
+                <a href="#" class="link">READ MORE <i class="fas fa-arrow-right"></i></a>
             </div>
-        </div>
-        <div class="item7">
-            <img style="height: 211px;" src="./images/blog/32.jpg" alt="blog">
-            <div class="sec7-text">
-
-                <p>17 May, 2017</p>
-                <h2>
-                    <a href="https://routeegy.github.io/Fokir/blog-details.html">Full Width Blog Post</a>
-                </h2>
-                <p>Lorem ipsum dolor sit amet, consectetur <br />adipisicing elit. Consequuntur ea, quis<br />
-                    magnam deserunt eius incidunt repellat<br /> molestiae.</p>
-
+            <div class="item7">
+                <img src="./images/blog/32.jpg" alt="blog">
+                <div class="sec7-text">
+                    <p>17 May, 2017</p>
+                    <h2><a href="#">Full Width Blog Post</a></h2>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Consequuntur ea, quis magnam deserunt eius incidunt repellat molestiae.</p>
+                </div>
+                <a href="#" class="link">READ MORE <i class="fas fa-arrow-right"></i></a>
             </div>
-            
-            <a href="#" style="padding-left: 15px; font-size: 14px;" class="link">READ MORE <i class="fa-solid fa-arrow-right"></i></a>
-
+            <div class="clr"></div>
         </div>
-        <div class="clr"></div>
-
     </div>
 
-    </div>
-    <div class="sec8" id="sec8">
-        <h1> Contact Us </h1>
-
+    <!-- ========== CONTACT SECTION ========== -->
+    <div class="sec8" id="contact">
+        <h1>Contact Us</h1>
         <form>
-            <input class="input1" type="text" name="name" placeholder="Name" required />
-            <input class="input2" type="email" name="email" placeholder="E-mail" required />
-            <br />
-            <br />
-
-            <input size="117" class="input3" type="text" name="subject" placeholder="subject" required />
-            <br />
-            <br />
-
-            <textarea rows="30" cols="113" placeholder="Message For You" required>
-
-            </textarea>
-            <br />
-            <br />
-            <button class="sec8-btn"> SEND MESSAGE</button>
+            <div class="form-row">
+                <input type="text" placeholder="Name" required>
+                <input type="email" placeholder="E-mail" required>
+            </div>
+            <input type="text" placeholder="Subject" required>
+            <textarea rows="6" placeholder="Message For You" required></textarea>
+            <button class="sec8-btn">SEND MESSAGE</button>
         </form>
     </div>
 
-
+    <!-- ========== FOOTER SECTION ========== -->
     <div class="sec9">
         <div class="container9">
             <ul>
-                <li>
-                    <a href="#">
-
-                        <i class="fa fa-facebook"></i>
-                    </a>
-                </li>
-                <li>
-                    <a href="#">
-
-                        <i class="fa fa-twitter"></i>
-                    </a>
-                </li>
-                <li>
-
-                    <a href="#">
-
-                        <i class="fa fa-google"></i>
-                    </a>
-                </li>
-                <li>
-                    <a href="#">
-
-                        <i class="fa fa-github"></i>
-                    </a>
-                </li>
+                <li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
+                <li><a href="#"><i class="fab fa-twitter"></i></a></li>
+                <li><a href="#"><i class="fab fa-google"></i></a></li>
+                <li><a href="#"><i class="fab fa-github"></i></a></li>
             </ul>
-            <p>
-                "Copy Right 2018 © By"
-                <a href="#"> Theme-fair </a>
-                "All Rights Reserved"
-            </p>
+            <p>Copy Right 2018 © By <a href="#">Theme-fair</a> All Rights Reserved</p>
         </div>
-
     </div>
 
+    <!-- ========== TYPEWRITER SCRIPT ========== -->
+    <script>
+        const words = ["Designer", "Developer", "Freelancer", "Engineer"];
+        let i = 0;
+        let currentWord = '';
+        let isDeleting = false;
+        const wordElement = document.getElementById('word');
+        const typingSpeed = 150;
+        const deletingSpeed = 100;
+        const delayBetweenWords = 1500;
 
+        function type() {
+            const fullWord = words[i];
 
+            if (isDeleting) {
+                currentWord = fullWord.substring(0, currentWord.length - 1);
+            } else {
+                currentWord = fullWord.substring(0, currentWord.length + 1);
+            }
 
+            wordElement.textContent = currentWord;
 
-<script>
-const words = ["Designer", "Developer", "Freelancer", "Engineer"];
-let i = 0;
-let currentWord = '';
-let isDeleting = false;
-const wordElement = document.getElementById('word');
-const typingSpeed = 150;
-const deletingSpeed = 100;
-const delayBetweenWords = 1500;
+            if (!isDeleting && currentWord === fullWord) {
+                setTimeout(() => {
+                    isDeleting = true;
+                    type();
+                }, delayBetweenWords);
+            } else if (isDeleting && currentWord === '') {
+                isDeleting = false;
+                i = (i + 1) % words.length;
+                setTimeout(type, typingSpeed);
+            } else {
+                setTimeout(type, isDeleting ? deletingSpeed : typingSpeed);
+            }
+        }
 
-function type() {
-    const fullWord = words[i];
-
-    if (isDeleting) {
-        currentWord = fullWord.substring(0, currentWord.length - 1);
-    } else {
-        currentWord = fullWord.substring(0, currentWord.length + 1);
+        type();
+        
+    </script>
+    <script>
+    // ========== COUNTER ANIMATION ==========
+    function animateCounter(element, start, end, duration) {
+        let startTimestamp = null;
+        const step = (timestamp) => {
+            if (!startTimestamp) startTimestamp = timestamp;
+            const progress = Math.min((timestamp - startTimestamp) / duration, 1);
+            element.innerText = Math.floor(progress * (end - start) + start);
+            if (progress < 1) {
+                window.requestAnimationFrame(step);
+            }
+        };
+        window.requestAnimationFrame(step);
     }
 
-    wordElement.textContent = currentWord;
+    // Intersection Observer to trigger counters when visible
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                const counterElements = entry.target.querySelectorAll('.counter-number');
+                counterElements.forEach(counter => {
+                    const target = parseInt(counter.getAttribute('data-target'));
+                    if (counter.getAttribute('data-animated') !== 'true') {
+                        counter.setAttribute('data-animated', 'true');
+                        animateCounter(counter, 0, target, 2000);
+                    }
+                });
+            }
+        });
+    }, { threshold: 0.5 });
 
-    if (!isDeleting && currentWord === fullWord) {
-        setTimeout(() => {
-            isDeleting = true;
-            type();
-        }, delayBetweenWords);
-    } else if (isDeleting && currentWord === '') {
-        isDeleting = false;
-        i = (i + 1) % words.length;
-        setTimeout(type, typingSpeed);
-    } else {
-        setTimeout(type, isDeleting ? deletingSpeed : typingSpeed);
+    // Apply observer to the counters section
+    const countersSection = document.querySelector('.sec5');
+    if (countersSection) {
+        observer.observe(countersSection);
     }
-}
-
-type();
 </script>
 </body>
-
 </html>
