@@ -199,12 +199,6 @@ h4 {
 }
 
 
-
-/* Add padding to overlay to prevent content from hiding under navbar */
-.sec1 .overlay {
-    padding-top: 80px;
-}
-
 /* Make sure hero content is properly positioned */
 .sec1 .content {
     position: absolute;
